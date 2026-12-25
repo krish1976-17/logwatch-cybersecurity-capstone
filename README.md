@@ -2,7 +2,7 @@
 
 LogWatch is a local-first training dashboard for reviewing fictional security events. It correlates identity, endpoint, network, and cloud activity with deterministic rules and shows the event evidence behind every finding.
 
-**Current delivery state:** source is available in the [public GitHub repository](https://github.com/krish1976-17/logwatch-cybersecurity-capstone). Public website hosting and search setup are in progress; there is not yet a published site URL.
+**Current delivery state:** source is available in the [public GitHub repository](https://github.com/krish1976-17/logwatch-cybersecurity-capstone). The website is live and publicly accessible at [LogWatch](https://logwatch-db5kbeev.manus.space/), with search and social metadata configured for its public origin. Search engines control indexing; results can take time to appear and are not guaranteed.
 
 ## Run and validate
 

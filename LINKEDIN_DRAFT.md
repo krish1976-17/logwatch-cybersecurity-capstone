@@ -7,7 +7,8 @@ The dashboard uses fictional training data and explainable rules. Each finding s
 I used the project to practice defensive analysis, secure input handling, privacy-aware design, and test-driven validation. The project includes requirements, architecture, and testing documentation; **130 tests pass**.
 
 Source and project documentation: https://github.com/krish1976-17/logwatch-cybersecurity-capstone
+Live website: https://logwatch-db5kbeev.manus.space/
 
 #Cybersecurity #BlueTeam #SecurityAnalytics #CapstoneProject
 
-**Status:** draft only; not posted. The source repository is public; the live website has not been published.
+**Status:** draft only; not posted. The source repository and website are public. Posting still requires a verified destination LinkedIn account and the user's separate approval of this exact text.
