@@ -1,14 +1,49 @@
 # LogWatch — Cybersecurity Capstone
 
-React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
+LogWatch is a local-first training dashboard for reviewing fictional security events. It correlates identity, endpoint, network, and cloud activity with deterministic rules and shows the event evidence behind every finding.
 
-- `pnpm dev`: development server; honors `PORT` (default 3000).
-- `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.
-- `pnpm db:migrate`: apply checked-in migrations. `pnpm db:push`: generate and apply new schema changes.
-- `pnpm check` / `pnpm test`: types and application tests.
+**Current delivery state:** source is being uploaded to the [public GitHub repository](https://github.com/krish1976-17/logwatch-cybersecurity-capstone). The site remains in managed preview; live publication still needs separate approval.
 
-Start with the Webdev skill's default-template guide. Platform login, storage, payments and service contracts live in its shared references; read the relevant capability before extending its helper.
+## Run and validate
 
-`server/_core/publicConfig.ts` exposes only named public runtime values. Private keys stay server-side. The platform serves managed `/manus-storage/` assets; the application does not register a second proxy.
+The managed preview uses the project's declared static Vite command on port 3000.
 
-Platform configuration is readable and editable through `webdev.config`. Default settings are initial values, not enforced constraints. The agent may modify the files, commands and configuration or follow the flexible guide for another stack.
+```bash
+pnpm dev:static
+pnpm check
+pnpm test
+pnpm build:static
+```
+
+The static build is written to `dist/public`. No backend or database is needed.
+
+## Use the dashboard
+
+The bundled dataset is entirely fictional. Open **Detections** to review the correlation rule, evidence event IDs, rationale, score, and human-led next steps. Open **Event stream** to search or filter the normalized UTC timeline.
+
+To import training data, select a local `.csv` or `.json` file. Files are parsed in the browser and are not uploaded or saved to a server. Import is limited to 5 MiB and 10,000 events. A failed import leaves the current dataset unchanged. Use **Reset sample** to restore the bundled events. **Export findings** downloads a JSON report to the local device.
+
+## CSV format
+
+CSV requires these case-insensitive headers: `id,timestamp,source,eventType,actor,asset,outcome`. Optional headers are `sourceIp,destinationIp,bytesOut,detail`. Timestamps must be ISO-8601 with a timezone, such as `2026-12-25T09:31:00Z`. Sources are `identity`, `endpoint`, `network`, and `cloud`.
+
+Example training row:
+
+```csv
+id,timestamp,source,eventType,actor,asset,sourceIp,destinationIp,outcome,bytesOut,detail
+sample-001,2026-12-25T09:31:00Z,cloud,cloud.token.created,ci-runner@northstar.example,BUILD-CLOUD-01,192.0.2.18,,success,,Fictional training event
+```
+
+JSON can be an array of event objects or an object with an `events` array. Each event uses the same field names as the CSV headers. `bytesOut` must be a non-negative whole number when present. Duplicate event IDs, malformed timestamps, unsupported sources, oversized files, and oversized datasets are rejected with a row-level message where possible.
+
+## Training rules
+
+The application applies four fixed rules: repeated identity failures followed by a same-actor and same-address success within ten minutes; an endpoint alert followed by cloud token creation for the same actor within thirty minutes; a cloud MFA-disable event; and a network egress event at or above 5,000,000 bytes.
+
+Risk scores prioritize manual review. They are not calibrated probabilities. A match is not proof of compromise, and response guidance is informational. The app does not contact an address, scan a host, disable an account, or perform remediation.
+
+## Privacy and safe use
+
+The example identities, hosts, events, and IP addresses are fictional. The addresses use documentation-only ranges. Imported event data remains in page memory during the current browser session and disappears when the page is closed or sample data is restored. LogWatch does not send event data to an application server or third party and does not persist events in local storage. Managed platform analytics may be configured separately; review that setting before public release.
+
+Do not use production logs or test systems without explicit authorization. LogWatch is designed for synthetic exercises and defensive learning, not external scanning or incident-response automation. See [`architecture.md`](architecture.md) and [`requirements.md`](requirements.md) for project boundaries and design details.
