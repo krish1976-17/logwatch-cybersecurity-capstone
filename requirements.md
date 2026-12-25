@@ -32,8 +32,10 @@ Build a browser-based defensive log analyzer that helps a student understand a s
 - Use the existing React, TypeScript, Tailwind, and Vite static starter.
 - Keep the project static with no backend, database, credentials, or external service dependency.
 - Maintain the existing `pnpm check`, `pnpm test`, and `pnpm build:static` workflows.
-- The site should be prepared for a GitHub repository and live website, but no GitHub push or publication may occur without a separate user confirmation.
+- Make the public root page search-friendly with meaningful initial HTML, accurate metadata, and crawlable public content; use only the actual published origin for canonical and sitemap URLs.
+- Preserve the privacy boundary: fictional examples only, imported logs processed locally, and no external scanning or automated response.
+- The user explicitly authorized the public GitHub repository and has now requested public website hosting for search visibility. Do not enable automatic publication as a standing default.
 
 ## Capstone deliverables
 
-Prepare a GitHub-ready project, live-site-ready build, security architecture, testing report, demo walkthrough/video, user documentation, and an unpublished LinkedIn post draft. The app and files may be prepared locally in the managed project. Stop and ask before pushing to GitHub or publishing the website.
+Prepare a GitHub-ready project, publicly hosted site, security architecture, testing report, demo walkthrough/video, user documentation, and an unpublished LinkedIn post draft. The website must remain a static client-side app with fictional training data. The demo MP4 is still outstanding, and the LinkedIn post remains unpublished pending confirmation of the exact content and account.

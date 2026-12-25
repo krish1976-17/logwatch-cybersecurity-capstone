@@ -1,24 +1,83 @@
 <!doctype html>
 <html lang="en">
-
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>LogWatch — Cybersecurity Capstone</title>
-    <!-- THIS IS THE START OF A COMMENT BLOCK, BLOCK TO BE DELETED: Google Fonts here, example:
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    THIS IS THE END OF A COMMENT BLOCK, BLOCK TO BE DELETED -->
+      name="description"
+      content="Explore a local-first cybersecurity training dashboard that links fictional identity, endpoint, network, and cloud events with explainable rules."
+    />
+    <meta
+      name="keywords"
+      content="cybersecurity log analysis, security event correlation, blue team training, synthetic security logs, incident response education"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LogWatch" />
+    <meta property="og:title" content="LogWatch | Cybersecurity Log Analysis Training" />
+    <meta
+      property="og:description"
+      content="Explore fictional security events and evidence-linked detections in a local-first browser training tool."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="LogWatch | Cybersecurity Log Analysis Training" />
+    <meta
+      name="twitter:description"
+      content="Explore fictional security events and evidence-linked detections in a local-first browser training tool."
+    />
+    <title>LogWatch | Cybersecurity Log Analysis Training</title>
+    <style>
+      .seo-fallback {
+        box-sizing: border-box;
+        max-width: 760px;
+        margin: 8vh auto;
+        padding: 2rem;
+        color: #17211e;
+        font: 16px/1.65 system-ui, sans-serif;
+      }
+      .seo-fallback h1,
+      .seo-fallback h2 {
+        line-height: 1.2;
+      }
+      .seo-fallback h1 {
+        font-size: clamp(2rem, 5vw, 3.25rem);
+      }
+      .seo-fallback h2 {
+        margin-top: 2rem;
+        font-size: 1.35rem;
+      }
+    </style>
   </head>
-
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main class="seo-fallback">
+        <h1>LogWatch: cybersecurity log analysis training</h1>
+        <p>
+          LogWatch is a local-first, browser-based training dashboard for exploring fictional
+          security events. It helps learners connect identity, endpoint, network, and cloud
+          activity using deterministic, explainable rules.
+        </p>
+        <h2>Review evidence-linked training signals</h2>
+        <p>
+          Inspect a UTC event timeline, filter normalized records, review findings with their
+          supporting events, and export a summary. Import CSV or JSON examples to validate and
+          analyze them in the current browser session.
+        </p>
+        <ul>
+          <li>Identity, endpoint, network, and cloud event families</li>
+          <li>Explainable correlations with evidence and human-led next steps</li>
+          <li>Fictional sample data and deterministic training rules</li>
+        </ul>
+        <h2>Privacy and safe use</h2>
+        <p>
+          Imported files are parsed locally in the browser and are not uploaded to a server.
+          LogWatch does not scan external systems, contact indicators, or perform automated
+          response actions. Findings are training signals, not proof of compromise; use only
+          fictional examples or data from systems you own or are authorized to analyze.
+        </p>
+        <p>JavaScript is required to use the interactive dashboard.</p>
+      </main>
+    </div>
     <script src="/api/platform/config.js"></script>
     <script type="module" src="/src/main.tsx"></script>
-
   </body>
-
 </html>

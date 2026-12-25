@@ -33,11 +33,15 @@ Rules do not contact IPs, hosts, identity providers, or cloud services. Scores p
 
 The principal trust boundary is the user's browser. Files can contain malformed or adversarial strings, so parsing is schema-based, input sizes are bounded, and imported text is not interpreted as HTML, JavaScript, a URL to fetch, or a command. The UI uses React's escaped text rendering. File contents remain in page memory and disappear when the page is closed or the sample set is restored.
 
-The application has no authentication, backend, database, analytics integration, or telemetry collection of its own. The managed host may provide platform-level analytics according to project configuration; confirm and adjust that setting before public release. The application does not trigger remediation or network activity. Users should use only fictional examples or logs from systems they own or are authorized to test.
+The application has no authentication, backend, database, analytics integration, or telemetry collection of its own. The managed host may provide platform-level analytics according to project configuration; the current project configuration has analytics enabled, so its setting must be made transparent before public release. The application does not trigger remediation or network activity. Users should use only fictional examples or logs from systems they own or are authorized to test.
 
 ## Validation plan
 
 Run TypeScript diagnostics, targeted Vitest tests, the full `pnpm test` suite, and `pnpm build:static`. Verify the routes manifest and preview HTTP response after startup. The test report will record commands, results, limits, and any checks that remain manual. Do not use real or production logs for validation.
+
+## Public search visibility
+
+The static HTML entry point carries the root page title, description, keywords, Open Graph/Twitter summaries, and a meaningful content fallback inside the React mount. The interactive dashboard replaces that fallback after JavaScript loads. No canonical URL or absolute sitemap origin is embedded until the platform returns the actual published URL. The root route is the only indexable page; its public description contains no imported or user-specific log data. Platform-generated `robots.txt` and `sitemap.xml` must be checked after publication. Search indexing is controlled by search engines and is not guaranteed by publication alone.
 
 ## Visual design
 

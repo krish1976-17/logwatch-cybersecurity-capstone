@@ -2,7 +2,7 @@
 
 LogWatch is a local-first training dashboard for reviewing fictional security events. It correlates identity, endpoint, network, and cloud activity with deterministic rules and shows the event evidence behind every finding.
 
-**Current delivery state:** source is being uploaded to the [public GitHub repository](https://github.com/krish1976-17/logwatch-cybersecurity-capstone). The site remains in managed preview; live publication still needs separate approval.
+**Current delivery state:** source is available in the [public GitHub repository](https://github.com/krish1976-17/logwatch-cybersecurity-capstone). Public website hosting and search setup are in progress; there is not yet a published site URL.
 
 ## Run and validate
 
@@ -44,6 +44,6 @@ Risk scores prioritize manual review. They are not calibrated probabilities. A m
 
 ## Privacy and safe use
 
-The example identities, hosts, events, and IP addresses are fictional. The addresses use documentation-only ranges. Imported event data remains in page memory during the current browser session and disappears when the page is closed or sample data is restored. LogWatch does not send event data to an application server or third party and does not persist events in local storage. Managed platform analytics may be configured separately; review that setting before public release.
+The example identities, hosts, events, and IP addresses are fictional. The addresses use documentation-only ranges. Imported event data remains in page memory during the current browser session and disappears when the page is closed or sample data is restored. LogWatch does not send event data to an application server or third party and does not persist events in local storage. Platform site analytics are disabled for this release; hosting/CDN-level processing may still apply.
 
 Do not use production logs or test systems without explicit authorization. LogWatch is designed for synthetic exercises and defensive learning, not external scanning or incident-response automation. See [`architecture.md`](architecture.md) and [`requirements.md`](requirements.md) for project boundaries and design details.
