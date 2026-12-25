@@ -8,6 +8,7 @@ I used the project to practice defensive analysis, secure input handling, privac
 
 Source and project documentation: https://github.com/krish1976-17/logwatch-cybersecurity-capstone
 Live website: https://logwatch-db5kbeev.manus.space/
+Demo video: https://github.com/krish1976-17/logwatch-cybersecurity-capstone/blob/main/demo/logwatch-demo.mp4
 
 #Cybersecurity #BlueTeam #SecurityAnalytics #CapstoneProject
 

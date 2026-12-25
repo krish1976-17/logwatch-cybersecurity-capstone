@@ -4,6 +4,8 @@ LogWatch is a local-first training dashboard for reviewing fictional security ev
 
 **Current delivery state:** source is available in the [public GitHub repository](https://github.com/krish1976-17/logwatch-cybersecurity-capstone). The website is live and publicly accessible at [LogWatch](https://logwatch-db5kbeev.manus.space/), with search and social metadata configured for its public origin. Search engines control indexing; results can take time to appear and are not guaranteed.
 
+Watch the [narrated 60-second demo](demo/logwatch-demo.mp4) for the detection, event-search, local-import, reset, and export workflow.
+
 ## Run and validate
 
 The managed preview uses the project's declared static Vite command on port 3000.
